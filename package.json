@@ -1,0 +1,29 @@
+{
+  "name": "peoples-housing-australia",
+  "version": "1.0.0",
+  "description": "peoples-housing-australia",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ATPlatform-Admin/peoples-housing-australia.git"
+  },
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/ATPlatform-Admin/peoples-housing-australia/issues"
+  },
+  "homepage": "https://github.com/ATPlatform-Admin/peoples-housing-australia#readme",
+  "dependencies": {
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.1"
+  }
+}
