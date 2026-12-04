@@ -62,7 +62,7 @@ function FormPreview() {
   return <section className="section form-section" id="interest">
     <div className="section-heading">
       <h2>Help shape what comes next.</h2>
-      <p>This preview shows how Australians could register interest in a home loan, the proposed fund, or both.</p>
+      <p>This preview shows how Australians could express interest in a home loan, investing in the proposed fund, or supporting the initiative.</p>
     </div>
     <form autoComplete="off" onSubmit={(event) => { event.preventDefault(); setComplete(true); }}>
       <p className="demo-note" id="preview-note">Demo form. Use example details. Nothing is sent or stored.</p>
@@ -74,17 +74,19 @@ function FormPreview() {
           <option value="support">I support the initiative</option>
         </select>
       </label>
-      {(interest === 'borrow' || interest === 'both') && <label>Which loan term would you prefer?
-        <select defaultValue="" required>
-          <option value="" disabled>Select a term</option>
-          {proposedTerms.map((term) => <option key={term}>{term} years</option>)}
-          <option>Unsure</option>
-        </select>
-      </label>}
-      {(interest === 'invest' || interest === 'both') && <label>How much might you consider investing?
-        <select defaultValue="Unsure">
-          {['Unsure', 'Under $1,000', '$1,000 to under $5,000', '$5,000 to under $10,000', '$10,000 to under $25,000', '$25,000 to under $50,000', '$50,000 to under $100,000', '$100,000 to $250,000', 'Over $250,000'].map((option) => <option key={option}>{option}</option>)}
-        </select>
+      {(interest === 'borrow' || interest === 'both') && <>
+        <label>Approximately how much do you owe on your current mortgage? (AUD, optional)
+          <input type="number" min="0" step="0.01" inputMode="decimal" placeholder="e.g. 350000" />
+        </label>
+        <label>What loan term would you prefer? (optional)
+          <input type="text" placeholder="e.g. 12 years" />
+        </label>
+      </>}
+      {interest !== 'borrow' && <label>
+        {interest === 'support'
+          ? 'How much might you contribute to support the initiative? (AUD, optional)'
+          : 'How much might you invest in the proposed fund? (AUD, optional)'}
+        <input type="number" min="0" step="0.01" inputMode="decimal" placeholder="e.g. 2500" />
       </label>}
       <div className="form-row">
         <label>Example first name<input required placeholder="Alex" /></label>
