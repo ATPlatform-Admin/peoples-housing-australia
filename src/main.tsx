@@ -105,7 +105,8 @@ function App() {
     <header className="header">
       <a className="brand" href="#"><span className="brand-mark" aria-hidden="true">⌂</span><span>People’s Housing<br />Australia</span></a>
       <nav aria-label="Main navigation">
-        <a href="#vision">The idea</a>
+        <a href="#vision">Why change?</a>
+        <a href="#how-it-works">How it could work</a>
         <a href="#calculator">Calculator</a>
         <a href="#interest">Form preview</a>
       </nav>
@@ -122,13 +123,28 @@ function App() {
       </section>
       <section className="section vision" id="vision">
         <div>
-          <h2>Funded by Australians, for Australians.</h2>
-          <p>We’re exploring an Australian-owned, member-controlled, not-for-profit lending organisation to help more people own their homes sooner.</p>
+          <h2>Let’s break the cycle of high mortgage interest.</h2>
+          <p>Australian households work hard to pay off their homes, while major banks report billions in profits. Commonwealth Bank alone reported $11 billion in cash net profit after tax across its business in the 2026 financial year. <a href="https://www.commbank.com.au/articles/newsroom/2026/10/agm-chair-address.html">CommBank’s 2026 results</a></p>
+        </div>
+        <div className="vision-statement">
+          <h3>More of what we earn could go towards owning our homes.</h3>
+          <p>We’re exploring an Australian-owned, member-controlled, not-for-profit lender. Any surplus would go back into the organisation to help more Australians access home loans.</p>
+        </div>
+      </section>
+      <section className="section vision" id="how-it-works">
+        <div>
+          <h2>How community-funded home loans could work.</h2>
+          <p>Australians could put some of their savings to work helping other Australians buy or refinance a home.</p>
+          <div className="funding-note">
+            <h3>More investment could fund more home loans.</h3>
+            <p>Investments of different sizes could add up to a larger pool of capital. The amount available to lend would depend on how much investors commit and how much the fund needs for costs and reserves.</p>
+          </div>
         </div>
         <ol className="model">
-          <li><strong>Australians pool their capital</strong><p>A proposed regulated fund would pool investments to finance eligible home loans. Capital would be at risk.</p></li>
-          <li><strong>Homeowners choose a loan term</strong><p>We’re exploring 10-, 15- and 20-year terms, with a target 1% rate and a $200 monthly fee while the loan is active.</p></li>
-          <li><strong>Principal funds more loans</strong><p>As borrowers repay principal, the fund could use that capital to help more households.</p></li>
+          <li><strong>Australians pool their investments</strong><p>A proposed regulated housing fund would bring together investments of different sizes. Investors could earn a modest return, and their capital would be at risk.</p></li>
+          <li><strong>The fund finances eligible home loans</strong><p>We’re exploring 10-, 15- and 20-year terms, with a target 1% interest rate and a $200 monthly fee while the loan is active.</p></li>
+          <li><strong>Interest and fees help cover costs</strong><p>Interest and fees would help cover operations, build reserves and support any investor returns.</p></li>
+          <li><strong>Principal can fund the next loan</strong><p>As borrowers repay the amount they borrowed, the fund could reuse available capital for new loans.</p></li>
         </ol>
       </section>
       <Calculator />
